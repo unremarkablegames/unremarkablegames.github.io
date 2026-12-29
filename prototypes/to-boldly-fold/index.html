@@ -5,9 +5,25 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0b1526">
   <title>To Boldly Fold</title>
-  <link rel="icon" href="./plane.svg">
-  <script type="module" crossorigin src="./assets/index-BG7UEUCV.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DQYh9Z2L.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%23121c32%22%2F%3E%3Cpath%20fill%3D%22%23ffe599%22%20d%3D%22M24%203%204%2041l13-5%207%208%207-8%2013%205Z%22%2F%3E%3Cpath%20fill%3D%22%231a7d99%22%20d%3D%22M24%205%2017%2036l7%208%207-8Z%22%2F%3E%3Cpath%20fill%3D%22%23ff6234%22%20d%3D%22M24%203%204%2041l6-3zm0%200%2020%2038-6-3z%22%2F%3E%3C%2Fsvg%3E">
+  <style>body[data-mode=boot]{margin:0;overflow:hidden}body[data-mode=boot] .console,body[data-mode=boot] .backdrop{visibility:hidden}body:not([data-mode=boot]) #loading{display:none}#loading{z-index:100;color:#17263c;background:radial-gradient(#14625a33 30%,#0325259c 100%),linear-gradient(#ffeec228 1px,#0000 1px) 50%/5em 5em,linear-gradient(90deg,#ffeec228 1px,#0000 1px) 50%/5em 5em,linear-gradient(#ffeec21a 1px,#0000 1px) 50%/25em 25em,linear-gradient(90deg,#ffeec21a 1px,#0000 1px) 50%/25em 25em,#10554e;place-items:center;font-size:min(1vw,1svh);display:grid;position:fixed;inset:0}#loading-card{box-sizing:border-box;outline-offset:-1.25em;text-align:center;background:repeating-linear-gradient(5deg,#9c6a2e05 0 1px,#0000 1px 4px),linear-gradient(115deg,#fff8e7,#f7e5c6);border-radius:.5em .8em .4em .7em;outline:.2em dashed #ad805a88;width:min(84vw,62svh);padding:4em 5em 5em;position:relative;transform:rotate(-1.5deg);box-shadow:0 .3em #cfaa79,0 .8em #85542f,0 1em #56371e,1em 2em 3em #061c1abe}#loading-card:before{content:"";background:repeating-linear-gradient(-55deg,#ffcd4eec 0 1.5em,#fff2c7ea 1.5em 3em);width:40%;height:5em;position:absolute;top:-2em;left:30%;transform:rotate(4deg);box-shadow:.2em .4em .5em #60361742}#loading-logo{stroke:none;fill:#fff2cf;filter:drop-shadow(.2em .6em .2em #67331660);width:90%;height:auto;margin:0 auto 2em;display:block;overflow:visible}#loading-line,#retry-load{text-transform:uppercase;font:italic 900 min(4.3vw,3.25svh)/1.1 Barlow Condensed,sans-serif}#loading-line{justify-content:space-between;align-items:center;display:flex}#loading-percent{color:#a73424;font-variant-numeric:tabular-nums}#loading-track{box-sizing:content-box;background:#15263b;border:.35em solid #15263b;border-radius:.5em;height:2.4em;margin-top:1.5em}#loading-fill{background:repeating-linear-gradient(-60deg,#ffce4b 0 1.2em,#efaa2c 1.2em 1.7em);width:0;height:100%;position:relative}#loading-fill svg{filter:drop-shadow(.3em 0 .2em #1015259c);width:5.5em;height:5.5em;position:absolute;top:50%;right:0;transform:translate(50%,-50%)rotate(90deg)}#retry-load{color:#fff6dc;cursor:pointer;background:#07605c;border:0;margin-top:1em;padding:.35em 1.3em}</style>
+  <script>
+    window.addEventListener('error', event => {
+      const target = event.target
+      if (!(target instanceof HTMLScriptElement || (target instanceof HTMLLinkElement && target.rel === 'stylesheet'))) return
+      document.documentElement.dataset.loadFailed = 'true'
+      const failed = () => {
+        document.getElementById('loading-status').textContent = 'Download interrupted'
+        const retry = document.getElementById('retry-load')
+        retry.hidden = false
+        retry.onclick = () => location.reload()
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', failed)
+      else failed()
+    }, true)
+  </script>
+  <script type="module" crossorigin src="./assets/index-Cx_3ihbE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BdvCc-kH.css">
 </head>
 <body data-mode="boot">
   <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -25,8 +41,41 @@
       <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2v20l16-10z"/></symbol>
       <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7 4v16M17 4v16"/></symbol>
       <symbol id="jet" viewBox="0 0 40 42"><path fill="#fff5d6" stroke="none" d="M20 1 1 36l14-4 5 9 5-9 14 4Z"/><path fill="#f85332" stroke="none" d="m20 1 19 35-5-2zm0 0L1 36l5-2Z"/><path fill="#73b9d4" stroke="none" d="M20 5v36l-5-9z"/><path fill="#294b6d" stroke="none" d="M20 5v36l5-9z"/></symbol>
+      <path id="burst" d="m0-12 2 9 8 3-8 2-2 10-2-10-9-2 9-3Z"/>
+      <g id="wordmark" font-family="'Black Han Sans', sans-serif" stroke-linejoin="round" text-anchor="middle">
+        <text x="150" y="97" font-size="65" textLength="251" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">BOLDLY</text>
+        <text x="145" y="166" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">FOLD</text>
+      </g>
+      <g id="game-logo" transform="rotate(-7 150 105)">
+        <path d="M16 135Q205 -6 271 32Q205 6 22 150Z" fill="#789dc8"/>
+        <g transform="translate(12 0) skewX(-9)">
+          <use href="#wordmark" fill="#060e24" stroke="#060e24" stroke-width="12" y="10"/>
+          <use href="#wordmark" fill="#952e28" stroke="#952e28" stroke-width="3" y="9"/>
+          <use href="#wordmark" fill="#fb5a2a" stroke="#fb5a2a" stroke-width="3" y="5"/>
+          <use href="#wordmark" fill="#fff2cf" stroke="#10182e" stroke-width="4" paint-order="stroke"/>
+          <text x="145" y="166" font-family="'Black Han Sans',sans-serif" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" text-anchor="middle" fill="#ffce44">FOLD</text>
+          <text x="59" y="43" font-family="'Black Han Sans',sans-serif" letter-spacing="-1" font-size="30" fill="#152538">TO</text>
+          <path d="M114 30l95 4-97 3zm-61 0-29 3 30 3z" fill="#ffba36"/>
+        </g>
+        <path d="M16 120C-20 171 51 214 257 150C150 195 0 208 6 158q0-18 10-38" fill="#ff5a28"/>
+        <path d="M15 130C-16 201 132 195 270 146C135 202 4 197 6 156Z" fill="#ffc834"/>
+        <use href="#jet" x="229" y="7" width="48" height="52" transform="rotate(56 253 33)"/>
+        <use href="#burst" x="38" y="15" fill="#ffcd49"/>
+        <use href="#burst" x="275" y="132" fill="#ffe692"/>
+        <use href="#burst" x="232" y="185" fill="#fff0ca"/>
+      </g>
     </defs>
   </svg>
+  <section id="loading" aria-label="Loading To Boldly Fold">
+    <div id="loading-card">
+      <svg id="loading-logo" viewBox="0 0 300 210" aria-hidden="true"><use href="#game-logo"/></svg>
+      <div id="loading-line"><span id="loading-status" role="status">Loading</span><span id="loading-percent">0%</span></div>
+      <div id="loading-track" role="progressbar" aria-label="Game assets" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <div id="loading-fill"><svg viewBox="0 0 40 42" aria-hidden="true"><use href="#jet"/></svg></div>
+      </div>
+      <button id="retry-load" hidden>Retry</button>
+    </div>
+  </section>
   <div class="backdrop" aria-hidden="true">
     <svg class="orbits" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
       <g fill="none" stroke="#8ea9d2">
@@ -40,31 +89,7 @@
     <aside class="rail left" aria-label="Player status">
       <h1 aria-label="To Boldly Fold" class="brand">
         <svg viewBox="0 0 300 210" aria-hidden="true">
-          <defs>
-            <path id="burst" d="m0-12 2 9 8 3-8 2-2 10-2-10-9-2 9-3Z"/>
-            <g id="wordmark" font-family="'Black Han Sans', sans-serif" stroke-linejoin="round" text-anchor="middle">
-              <text x="150" y="97" font-size="65" textLength="251" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">BOLDLY</text>
-              <text x="145" y="166" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">FOLD</text>
-            </g>
-          </defs>
-          <g transform="rotate(-7 150 105)">
-            <path d="M16 135Q205 -6 271 32Q205 6 22 150Z" fill="#789dc8"/>
-            <g transform="translate(12 0) skewX(-9)">
-              <use href="#wordmark" fill="#060e24" stroke="#060e24" stroke-width="12" y="10"/>
-              <use href="#wordmark" fill="#952e28" stroke="#952e28" stroke-width="3" y="9"/>
-              <use href="#wordmark" fill="#fb5a2a" stroke="#fb5a2a" stroke-width="3" y="5"/>
-              <use href="#wordmark" fill="#fff2cf" stroke="#10182e" stroke-width="4" paint-order="stroke"/>
-              <text x="145" y="166" font-family="'Black Han Sans',sans-serif" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" text-anchor="middle" fill="#ffce44">FOLD</text>
-              <text x="59" y="43" font-family="'Black Han Sans',sans-serif" letter-spacing="-1" font-size="30" fill="#fff2cf">TO</text>
-              <path d="M114 30l95 4-97 3zm-61 0-29 3 30 3z" fill="#ffba36"/>
-            </g>
-            <path d="M16 120C-20 171 51 214 257 150C150 195 0 208 6 158q0-18 10-38" fill="#ff5a28"/>
-            <path d="M15 130C-16 201 132 195 270 146C135 202 4 197 6 156Z" fill="#ffc834"/>
-            <use href="#jet" x="229" y="7" width="48" height="52" transform="rotate(56 253 33)"/>
-            <use href="#burst" x="38" y="15" fill="#ffcd49"/>
-            <use href="#burst" x="275" y="132" fill="#ffe692"/>
-            <use href="#burst" x="232" y="185" fill="#fff0ca"/>
-          </g>
+          <use href="#game-logo"/>
         </svg>
       </h1>
 
@@ -131,7 +156,7 @@
         <span><svg aria-hidden="true"><use href="#jet"/></svg><b id="remaining-lives"></b></span>
       </div>
       <div id="victory" aria-live="polite" hidden>
-        <div id="medal" hidden><span>★★★★★</span><img src="./orbit/ship.webp" alt=""></div>
+        <div id="medal" hidden><span>★★★★★</span><img id="medal-ship" alt=""></div>
         <strong><svg aria-hidden="true"><use href="#star"/></svg><span id="verdict">Boss defeated!</span><svg aria-hidden="true"><use href="#star"/></svg></strong>
         <div id="banked" hidden>Final score <b id="final-score"></b></div>
         <button id="continue" hidden>Press any key to continue</button>
