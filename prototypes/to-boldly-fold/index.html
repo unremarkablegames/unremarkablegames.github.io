@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1526">
+  <title>To Boldly Fold</title>
+  <link rel="icon" href="./plane.svg">
+  <script type="module" crossorigin src="./assets/index-BG7UEUCV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DQYh9Z2L.css">
+</head>
+<body data-mode="boot">
+  <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="star" viewBox="0 0 24 24"><path d="m12 1.4 3.2 6.8 7.5 1-5.45 5.15 1.4 7.45L12 18.2l-6.65 3.6 1.4-7.45L1.3 9.2l7.5-1z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3.5 5.5V11c0 5.4 6 9.4 8.5 11 2.5-1.6 8.5-5.6 8.5-11V5.5z"/><path fill="currentColor" stroke="none" d="M12 5.8 6.7 8v3q.3 3.9 5.3 7z"/></symbol>
+      <symbol id="orbit" viewBox="0 0 24 24"><path d="M20.5 16A9 9 0 1 0 17 20"/><path d="M20.5 9.5V16H14"/></symbol>
+      <symbol id="tune" viewBox="0 0 24 24"><path d="M2 6h10m5 0h5M2 17h5m5 0h10"/><circle cx="14.5" cy="6" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></symbol>
+      <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path d="M16 8q3 4 0 8m3-11q6 7 0 14"/></symbol>
+      <symbol id="quiet" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6M22 9l-6 6"/></symbol>
+      <symbol id="pad" viewBox="0 0 24 24"><path d="M9 6h6c5 0 5 1 7 10q-.2 5-5 1l-2.5-2h-5L7 17q-4.8 4-5-1C4 7 4 6 9 6Z"/><path d="M5.5 10.5h4m-2-2v4M15.5 11v.5m2-2.5v.5"/></symbol>
+      <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1.5M10 1.8h4M18 6l2-2"/></symbol>
+      <symbol id="close-icon" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+      <symbol id="log-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 2h6v4H9zM8 11h8M8 16h5"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2v20l16-10z"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7 4v16M17 4v16"/></symbol>
+      <symbol id="jet" viewBox="0 0 40 42"><path fill="#fff5d6" stroke="none" d="M20 1 1 36l14-4 5 9 5-9 14 4Z"/><path fill="#f85332" stroke="none" d="m20 1 19 35-5-2zm0 0L1 36l5-2Z"/><path fill="#73b9d4" stroke="none" d="M20 5v36l-5-9z"/><path fill="#294b6d" stroke="none" d="M20 5v36l5-9z"/></symbol>
+    </defs>
+  </svg>
+  <div class="backdrop" aria-hidden="true">
+    <svg class="orbits" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="#8ea9d2">
+        <circle cx="-160" cy="955" r="540"/><circle cx="-160" cy="955" r="574" stroke-dasharray="2,12" stroke-width="2"/>
+        <circle cx="1710" cy="42" r="532"/><circle cx="1710" cy="42" r="560" stroke-dasharray="2,12" stroke-width="2"/>
+      </g>
+    </svg>
+  </div>
+
+  <main class="console" aria-label="To Boldly Fold">
+    <aside class="rail left" aria-label="Player status">
+      <h1 aria-label="To Boldly Fold" class="brand">
+        <svg viewBox="0 0 300 210" aria-hidden="true">
+          <defs>
+            <path id="burst" d="m0-12 2 9 8 3-8 2-2 10-2-10-9-2 9-3Z"/>
+            <g id="wordmark" font-family="'Black Han Sans', sans-serif" stroke-linejoin="round" text-anchor="middle">
+              <text x="150" y="97" font-size="65" textLength="251" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">BOLDLY</text>
+              <text x="145" y="166" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3">FOLD</text>
+            </g>
+          </defs>
+          <g transform="rotate(-7 150 105)">
+            <path d="M16 135Q205 -6 271 32Q205 6 22 150Z" fill="#789dc8"/>
+            <g transform="translate(12 0) skewX(-9)">
+              <use href="#wordmark" fill="#060e24" stroke="#060e24" stroke-width="12" y="10"/>
+              <use href="#wordmark" fill="#952e28" stroke="#952e28" stroke-width="3" y="9"/>
+              <use href="#wordmark" fill="#fb5a2a" stroke="#fb5a2a" stroke-width="3" y="5"/>
+              <use href="#wordmark" fill="#fff2cf" stroke="#10182e" stroke-width="4" paint-order="stroke"/>
+              <text x="145" y="166" font-family="'Black Han Sans',sans-serif" font-size="93" textLength="252" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" text-anchor="middle" fill="#ffce44">FOLD</text>
+              <text x="59" y="43" font-family="'Black Han Sans',sans-serif" letter-spacing="-1" font-size="30" fill="#fff2cf">TO</text>
+              <path d="M114 30l95 4-97 3zm-61 0-29 3 30 3z" fill="#ffba36"/>
+            </g>
+            <path d="M16 120C-20 171 51 214 257 150C150 195 0 208 6 158q0-18 10-38" fill="#ff5a28"/>
+            <path d="M15 130C-16 201 132 195 270 146C135 202 4 197 6 156Z" fill="#ffc834"/>
+            <use href="#jet" x="229" y="7" width="48" height="52" transform="rotate(56 253 33)"/>
+            <use href="#burst" x="38" y="15" fill="#ffcd49"/>
+            <use href="#burst" x="275" y="132" fill="#ffe692"/>
+            <use href="#burst" x="232" y="185" fill="#fff0ca"/>
+          </g>
+        </svg>
+      </h1>
+
+      <section class="scoreboard">
+        <div class="row"><h2>Score</h2><strong id="multi">×1.0</strong></div>
+        <div id="points" class="number">0000000</div>
+        <div class="row best"><span><svg><use href="#star"/></svg>Best</span><span id="best">0000000</span></div>
+      </section>
+      <section id="arsenal" hidden>
+        <div class="row"><h2 id="gun-name">Arsenal</h2><span id="stack-size"></span></div>
+        <div id="weapons"></div>
+        <div id="link-status"></div>
+      </section>
+      <section class="systems">
+        <div class="stat shield">
+          <div class="row"><h2><svg><use href="#shield"/></svg>Shield</h2><b id="guard">Online</b></div>
+          <div class="meter"><div id="guard-fill"></div></div>
+        </div>
+        <div class="stat loop" data-legacy-loop>
+          <div class="row"><h2><svg><use href="#orbit"/></svg>Loop</h2><b id="loop-state">Ready</b></div>
+          <div class="meter"><div id="loop-fill"></div></div>
+        </div>
+      </section>
+    </aside>
+
+    <section id="board" class="board" aria-label="Playfield">
+      <span id="ship-status" class="sr-only" role="status"></span>
+      <canvas id="game" aria-describedby="ship-status" aria-label="To Boldly Fold. Move with WASD. Press Shift+X or both shoulder buttons to reset the weapon. Press Escape to pause and access Restart flight."></canvas>
+      <div class="registration" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div id="tear" hidden aria-hidden="true"><i></i><i></i></div>
+      <div id="flash"></div>
+      <div class="boss-meter" id="boss" hidden><div id="boss-title">The Three-Hole Punch</div><div class="meter"><div id="boss-fill"></div></div></div>
+      <div id="phase-break" hidden>
+        <div class="taunt"><strong id="phase-label"></strong><span id="phase-line"></span><i id="phase-time"></i></div>
+      </div>
+      <div id="notice" hidden></div>
+      <div id="preflight" hidden>
+        <div class="radio-card" aria-live="polite" aria-atomic="true">
+          <svg class="insignia" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="56" fill="#d68a38" stroke="#70411f" stroke-width="3"/>
+            <circle cx="60" cy="60" r="52" fill="#162c46" stroke="#ffdb80" stroke-width="5"/>
+            <circle cx="60" cy="60" r="45" stroke="#fff1be" stroke-dasharray="3 5"/>
+            <g class="wings" fill="#ffc849" stroke="#8d481d" stroke-width="1.5">
+              <path d="M19 47H101L94 57H26ZM29 61H91L84 70H36ZM39 74H81L74 82H46Z"/>
+              <circle cx="60" cy="59" r="24" fill="#bc3523" stroke="#ffe3a2" stroke-width="3"/>
+              <use href="#star" x="41" y="39" width="38" height="38" color="#ffde85"/>
+            </g>
+            <g class="android" stroke="#e2f1de" stroke-width="3">
+              <path d="M60 32V44M27 54V69M93 54V69"/>
+              <circle cx="60" cy="30" r="5" fill="#ffcb42" stroke="#ffcb42"/>
+              <rect x="33" y="42" width="54" height="40" rx="11" fill="#42aba6"/>
+              <rect x="39" y="49" width="42" height="20" rx="8" stroke="none" fill="#14273f"/>
+              <path d="M50 57V61M70 57V61" stroke-width="6" stroke="#ffd769"/>
+              <path d="M55 75H65"/>
+            </g>
+          </svg>
+          <strong id="speaker"></strong>
+          <p id="dialogue"></p>
+        </div>
+        <button id="skip"><span id="skip-key">Space</span> Skip <svg aria-hidden="true"><use href="#play"/></svg></button>
+      </div>
+      <div id="life-loss" role="alert" aria-atomic="true" hidden>
+        <strong>Life lost</strong>
+        <span><svg aria-hidden="true"><use href="#jet"/></svg><b id="remaining-lives"></b></span>
+      </div>
+      <div id="victory" aria-live="polite" hidden>
+        <div id="medal" hidden><span>★★★★★</span><img src="./orbit/ship.webp" alt=""></div>
+        <strong><svg aria-hidden="true"><use href="#star"/></svg><span id="verdict">Boss defeated!</span><svg aria-hidden="true"><use href="#star"/></svg></strong>
+        <div id="banked" hidden>Final score <b id="final-score"></b></div>
+        <button id="continue" hidden>Press any key to continue</button>
+      </div>
+      <div class="cta" id="launch">
+        <button id="start" disabled><svg><use href="#play"/></svg><span id="start-text">Loading</span><svg><use href="#play"/></svg></button>
+        <div class="prompt" id="prompt"></div>
+      </div>
+      <div class="cover" id="cover" hidden>
+        <section class="paper" role="dialog" aria-labelledby="overlay-title">
+          <div class="stamp" id="kicker"></div>
+          <div class="stamp" id="clear-stamp" hidden></div>
+          <h2 id="overlay-title">Paused</h2>
+          <p id="taunt" hidden></p>
+          <div id="readout"></div>
+          <p id="circuit-info" hidden>Keep your ship and gun<br>Faster shots · Denser volleys · Tougher foes</p>
+          <button id="primary" class="primary">Resume</button>
+          <button id="secondary" class="secondary">Restart flight</button>
+          <div id="menu-help" class="prompt">↑ ↓ Select · Enter Confirm</div>
+        </section>
+      </div>
+    </section>
+
+    <aside class="rail right" aria-label="Flight console">
+      <section class="mission">
+        <div class="id"><span class="stamp" id="stage-stamp">Stage 01</span><i aria-hidden="true"></i><span id="circuit">Circuit 1</span></div>
+        <div id="stages" role="group" aria-label="Starting stage" hidden>
+          <button id="first" aria-pressed="true">Stage 1</button>
+          <button id="second" aria-pressed="false">Stage 2</button>
+          <button id="third" aria-pressed="false">Stage 3</button>
+          <button id="fourth" aria-pressed="false">Stage 4</button>
+          <button id="fifth" aria-pressed="false">Stage 5</button>
+        </div>
+        <h2 id="mission-name" class="mission-title">Paper Orbit</h2>
+        <div id="trial-info" hidden><span id="burst-info">Marked ships fire on death</span><span id="damage-info"></span></div>
+        <div class="row time"><span><svg><use href="#time"/></svg><strong id="timer-label">Time left</strong></span><b id="timer">01:30</b></div>
+        <div class="meter" id="time-line"><div id="remaining"></div></div>
+        <div class="wave"><b id="wave">01</b><span id="wave-name">First contact</span></div>
+      </section>
+      <section id="patch-book" hidden>
+        <h2>Patch book</h2>
+        <div id="patch-list"></div>
+        <div id="patch-nav" hidden><button id="previous" aria-label="Previous patches">◀</button><span id="page-label"></span><button id="next" aria-label="Next patches">▶</button></div>
+      </section>
+      <section class="controls">
+        <div class="control-title"><h2>Controls</h2><button id="switch" title="Show gamepad controls" aria-label="Show gamepad controls"><svg><use href="#pad"/></svg></button></div>
+        <div class="help" id="keys">
+          <div><span>Move</span><span class="buttons"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></div>
+          <div data-legacy-loop><span>Loop</span><kbd class="wide">Space</kbd></div>
+          <div><span>Pause</span><kbd class="wide">Esc</kbd></div>
+          <div><span>Restart</span><span class="buttons">Pause menu</span></div>
+        </div>
+        <div class="help" id="pad-help" hidden>
+          <div><span>Move</span><span class="buttons">D-pad / L stick</span></div>
+          <div data-legacy-loop><span>Loop</span><kbd class="wide">A / ✕</kbd></div>
+          <div><span>Pause</span><kbd class="wide">Start</kbd></div>
+          <div><span>Restart</span><span class="buttons">Pause menu</span></div>
+        </div>
+        <button type="button" id="reset-weapon" aria-keyshortcuts="Shift+X" title="Discard all fitted patches and return to Pew Pew" disabled>
+          <span>Reset weapon</span><kbd id="reset-binding">Shift + X</kbd>
+        </button>
+      </section>
+      <div class="utility">
+        <button class="utility-button" id="tuning" hidden><svg><use href="#tune"/></svg>Flight tuning</button>
+        <button class="utility-button" id="log-button"><svg><use href="#log-icon"/></svg>Flight log <span id="count"></span></button>
+        <div class="options">
+          <button id="audio" aria-label="Toggle sound"><svg><use id="sound-icon" href="#sound"/></svg><span id="soundstate">Sound on</span></button>
+          <button id="mix-button" aria-label="Audio mix" aria-keyshortcuts="M" hidden>Mix <kbd id="mix-key">M</kbd></button>
+          <button id="pause-button" aria-label="Pause game" title="Pause game" disabled><svg><use id="pause-icon" href="#pause"/></svg></button>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <dialog id="drawer" aria-labelledby="panel-title">
+    <div class="row"><div class="stamp">To Boldly Fold</div><button id="close" aria-label="Close"><svg><use href="#close-icon"/></svg></button></div>
+    <h2 id="panel-title">Flight tuning</h2>
+    <section id="mix" hidden>
+      <div id="mix-levels"></div>
+      <div class="drawer-actions">
+        <button class="secondary" id="mix-mute">Mute</button>
+        <button class="secondary" id="mix-defaults">Defaults</button>
+        <button class="primary" id="mix-done">Done</button>
+      </div>
+      <p id="mix-help" class="prompt">↑ ↓ Select · ← → Adjust · Esc Back</p>
+      <p id="mix-error" role="status" hidden>Storage unavailable. Changes apply to this session.</p>
+    </section>
+    <section id="adjustments">
+      <div id="sliders"></div>
+      <label id="trial-field" hidden>Variant <select id="variant"></select></label>
+      <label id="stage-field">Start at <select id="stage-select"><option value="1">Stage 1 · Full run</option><option value="2">Stage 2 · Practice</option><option value="boss">Stage 2 · Seam Reaper</option><option value="3">Stage 3 · Practice</option><option value="marker">Stage 3 · Mark the Merciless</option><option value="4">Stage 4 · Practice</option><option value="melt">Stage 4 · Baron von Melt</option><option value="5">Stage 5 · Practice</option><option value="sketch">Stage 5 · Sketch Eraser</option></select></label>
+      <label id="seed-field" hidden>Drop seed <input id="seed" type="number" placeholder="Random" min="0" max="4294967295" step="1"></label>
+      <div class="drawer-actions"><button id="reset" class="secondary">Defaults</button><button class="primary" id="apply">Apply</button></div>
+    </section>
+    <section id="log" hidden>
+      <div id="entries"></div>
+      <button class="primary" id="export" hidden>Export runs</button>
+    </section>
+  </dialog>
+</body>
+</html>
